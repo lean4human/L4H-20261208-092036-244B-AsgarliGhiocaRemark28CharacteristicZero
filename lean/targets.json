@@ -24,6 +24,30 @@
           "value": "这一命题考察无穷多个参数处的公共目标命中是否迫使两条标记轨道满足统一关系，或迫使一个起点在统一时刻到达目标。"
         }
       },
+      "review": {
+        "boundary_cases": "Degree two, all-zero lower coefficients, potentially coincident sections and time zero for the comparison iterates are included. Every actual common hit and every uniform hit uses positive time.",
+        "correspondence": {
+          "conclusion": "Either one polynomial g family commutes with one positive iterate and relates the two marks through fixed nonnegative comparison times, or one fixed mark reaches β at one fixed positive time at every parameter.",
+          "correspondence": "The frozen target encodes the family as Fin (d − 1) coefficient polynomials, the shared-hit infinitude as Set.Infinite and both universal-in-parameter alternatives. The two orientations of (2.3.2) are equivalent to a globally valid orientation by the polynomial identity argument.",
+          "definitions": "The family has leading term x^d, zero degree d − 1 coefficient and polynomial lower coefficients. The marked sections use polynomial evaluations and the times use compositional iteration.",
+          "hypotheses": "An arbitrary characteristic-zero field L, parameters in its algebraic closure, fixed d ≥ 2, polynomial coefficients and marked sections over L, and infinitely many parameters allowing two independent positive-time hits of β.",
+          "reviewer": "site-review-1WTPLtnIexgV_7d_dKd8vcsuQf_wu0lDS05ba1Dh1Es",
+          "scope": "The whole characteristic-zero expectation of Remark 2.8, using normal form as in Conjecture 2.6. The conjecture in prime characteristic and the other questions have separate scopes.",
+          "source_statement": "Shamil Asgarli and Dragos Ghioca, arXiv:2508.06279v2, §2.3, Remark 2.8, pp. 7–8, with Conjecture 2.6, equations (2.3.1)–(2.3.2), p. 6, and §1.1, p. 1. Remark 2.8 predicts that infinitude of common target parameters implies alternative (1) or (2) in characteristic zero."
+        },
+        "dependencies": "Mathlib at 56a005855ea17e0b0958f73ec801ae140b0a1679 on Lean 4.35.0, including algebraic closures, polynomials, compositional iteration and infinite sets.",
+        "domains": "The universe-polymorphic base L is a field with CharZero. AlgebraicClosure L is the common carrier for parameters and orbit points. Polynomial L and Polynomial (Polynomial L) encode marks, coefficients and the commuting family.",
+        "evidence": {
+          "audit_sha256": "5369014f22a8d11ee7b1b3a71b9bd021a2237af3c48e0198aadcfbe908317c8b",
+          "owner_pull_request": 1,
+          "proposal_sha256": "0bac7a3b57ae239fbe1f88a821dec772729846be500369c3fd30f1edfbd0850d"
+        },
+        "nonvacuity": "For L = ℚ the family fλ(x) = x² with marked sections T³, T⁵ and 1 has infinitely many common parameters because all roots of unity of 2-power order occur. The frozen target and an exact negation were independently compiled.",
+        "preparer": "site-publication-3a4cd6943346ba336e48f67850e5489b9004fed0",
+        "reviewer": "site-review-1WTPLtnIexgV_7d_dKd8vcsuQf_wu0lDS05ba1Dh1Es",
+        "source_sha256": "3984f212e71a1c6a2f552f57164197e315701e52785246d70089dbfda50bdfd0",
+        "target_digest": "a70601fbc58379cbd89b26985289c7c2dd6a00367800999332ea5639cf846ddf"
+      },
       "source": {
         "authors": [
           "Shamil Asgarli",
@@ -35,7 +59,7 @@
         "revision": "3a4cd6943346ba336e48f67850e5489b9004fed0",
         "sha256": "3984f212e71a1c6a2f552f57164197e315701e52785246d70089dbfda50bdfd0"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "a70601fbc58379cbd89b26985289c7c2dd6a00367800999332ea5639cf846ddf"
     }
   }

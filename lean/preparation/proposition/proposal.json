@@ -1,0 +1,100 @@
+{
+  "clauses": [
+    {
+      "excerpt": "Let $L$ be any field of characteristic zero",
+      "id": "field-and-normal-form",
+      "lean_fragment": "[Field L] [CharZero L] (d : ℕ) (_ : 2 ≤ d)",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "Does infinitude of $C(\\alpha_1,\\alpha_2;\\beta)$ imply",
+      "id": "common-target-infinitude",
+      "lean_fragment": "Set.Infinite {parameter : AlgebraicClosure L |",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "There exist a polynomial family $g_\\lambda(x)$",
+      "id": "commuting-family-relation",
+      "lean_fragment": "(∃ (g : L[X][X]) (k m n : ℕ), 0 < k ∧",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "a fixed positive integer $k$ and a fixed index $j\\in\\{1,2\\}$",
+      "id": "uniform-hit",
+      "lean_fragment": "(∃ k : ℕ, 0 < k ∧",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "at least one of the following conditions holds?",
+      "id": "characteristic-zero-analogue",
+      "lean_fragment": "[CharZero L]",
+      "source": "README.md"
+    }
+  ],
+  "environment": {
+    "lean_toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+  },
+  "kind": "open-question",
+  "producer_operation": "site-publication-3a4cd6943346ba336e48f67850e5489b9004fed0",
+  "reading": {
+    "en": {
+      "contribution": "The target gives the normal-form polynomial-family implication with the commuting-family relation or a uniform positive-time hit.",
+      "credit": "Shamil Asgarli and Dragos Ghioca stated the characteristic-zero expectation in the first preprint on 8 August 2025. It appears in arXiv v2 dated 1 April 2026 and in Math. Z. 313(2), article 29, published online 19 May 2026.",
+      "motivation": "Remark 2.8 asks what dynamical constraints follow when the two marked forward orbits share their target at infinitely many parameter values in characteristic zero.",
+      "statement": "Let $L$ be any field of characteristic zero and fix an algebraic closure $\\overline L$. Take an integer $d\\ge 2$ and polynomials $c_0,\\ldots,c_{d-2},\\alpha_1,\\alpha_2,\\beta\\in L[z]$. For each $\\lambda\\in\\overline L$ define the polynomial in normal form\n\n$$f_\\lambda(x)=x^d+\\sum_{i=0}^{d-2}c_i(\\lambda)x^i.$$\n\nWrite $f^{\\circ n}$ for the $n$th compositional iterate and take $f^{\\circ 0}=\\mathrm{id}$. Define the set of common-target parameters by\n\n$$C(\\alpha_1,\\alpha_2;\\beta)=\\{\\lambda\\in\\overline L:\\exists m,n\\ge 1,\\ f_\\lambda^{\\circ m}(\\alpha_1(\\lambda))=f_\\lambda^{\\circ n}(\\alpha_2(\\lambda))=\\beta(\\lambda)\\}.$$\n\nDoes infinitude of $C(\\alpha_1,\\alpha_2;\\beta)$ imply that at least one of the following conditions holds?\n\n**(1)** There exist a polynomial family $g_\\lambda(x)$ with coefficients polynomial in $\\lambda$ over $L$ and fixed integers $k>0$ and $m,n\\ge 0$. The family may be unnormalized. For all $\\lambda\\in\\overline L$,\n\n$$f_\\lambda^{\\circ k}\\circ g_\\lambda=g_\\lambda\\circ f_\\lambda^{\\circ k}$$\n\nand\n\n$$f_\\lambda^{\\circ m}(\\alpha_1(\\lambda))=g_\\lambda(f_\\lambda^{\\circ n}(\\alpha_2(\\lambda)))\\quad\\text{or}\\quad f_\\lambda^{\\circ m}(\\alpha_2(\\lambda))=g_\\lambda(f_\\lambda^{\\circ n}(\\alpha_1(\\lambda))).$$\n\n**(2)** There exist a fixed positive integer $k$ and a fixed index $j\\in\\{1,2\\}$ such that\n\n$$f_\\lambda^{\\circ k}(\\alpha_j(\\lambda))=\\beta(\\lambda)\\qquad(\\lambda\\in\\overline L).$$",
+      "title": "Asgarli–Ghioca’s characteristic-zero analogue for colliding orbits (Remark 2.8)"
+    },
+    "zh": {
+      "contribution": "冻结目标表述正常形多项式族的蕴含式。结论要求存在交换多项式族给出的两轨道关系，或某条标记轨道在全体参数处于同一正时刻命中目标。",
+      "credit": "Shamil Asgarli 与 Dragos Ghioca 于 2025 年 8 月 8 日在首版预印本提出这一特征零命题。2026 年 4 月 1 日的 arXiv v2 和 2026 年 5 月 19 日在线发表的期刊版本均保留了该备注。",
+      "motivation": "备注 2.8 考察在特征零下，两条标记轨道在无穷多个参数处到达共同目标时，能否导出轨道之间的代数关系。",
+      "statement": "设 $L$ 为任意特征零域，固定其代数闭包 $\\overline L$。取整数 $d\\ge 2$ 和多项式 $c_0,\\ldots,c_{d-2},\\alpha_1,\\alpha_2,\\beta\\in L[z]$。对每个 $\\lambda\\in\\overline L$，定义正常形多项式\n\n$$f_\\lambda(x)=x^d+\\sum_{i=0}^{d-2}c_i(\\lambda)x^i.$$\n\n记 $f^{\\circ n}$ 为 $n$ 次复合迭代，并令 $f^{\\circ 0}=\\mathrm{id}$。定义公共目标参数集\n\n$$C(\\alpha_1,\\alpha_2;\\beta)=\\{\\lambda\\in\\overline L:\\exists m,n\\ge 1,\\ f_\\lambda^{\\circ m}(\\alpha_1(\\lambda))=f_\\lambda^{\\circ n}(\\alpha_2(\\lambda))=\\beta(\\lambda)\\}.$$\n\n若 $C(\\alpha_1,\\alpha_2;\\beta)$ 无穷，以下两项是否至少成立一项？\n\n**(1)** 存在多项式族 $g_\\lambda(x)$，其系数是关于 $\\lambda$ 的 $L$ 上多项式，并存在固定整数 $k>0$ 和 $m,n\\ge 0$。允许该族采用一般形式。对每个 $\\lambda\\in\\overline L$，都有\n\n$$f_\\lambda^{\\circ k}\\circ g_\\lambda=g_\\lambda\\circ f_\\lambda^{\\circ k}$$\n\n并且\n\n$$f_\\lambda^{\\circ m}(\\alpha_1(\\lambda))=g_\\lambda(f_\\lambda^{\\circ n}(\\alpha_2(\\lambda)))\\quad\\text{或}\\quad f_\\lambda^{\\circ m}(\\alpha_2(\\lambda))=g_\\lambda(f_\\lambda^{\\circ n}(\\alpha_1(\\lambda))).$$\n\n**(2)** 存在固定的正整数 $k$ 和固定指标 $j\\in\\{1,2\\}$，使得\n\n$$f_\\lambda^{\\circ k}(\\alpha_j(\\lambda))=\\beta(\\lambda)\\qquad(\\lambda\\in\\overline L).$$",
+      "title": "Asgarli–Ghioca 轨道碰撞命题的特征零类比（备注 2.8）"
+    }
+  },
+  "repository": "lean4human/L4H-20261208-092036-244B-AsgarliGhiocaRemark28CharacteristicZero",
+  "review_scope": {
+    "boundary_cases": "Degree two, all-zero lower coefficients, potentially coincident sections and time zero for the comparison iterates are included. Every actual common hit and every uniform hit uses positive time.",
+    "correspondence": {
+      "conclusion": "Either one polynomial g family commutes with one positive iterate and relates the two marks through fixed nonnegative comparison times, or one fixed mark reaches β at one fixed positive time at every parameter.",
+      "correspondence": "The frozen target encodes the family as Fin (d − 1) coefficient polynomials, the shared-hit infinitude as Set.Infinite and both universal-in-parameter alternatives. The two orientations of (2.3.2) are equivalent to a globally valid orientation by the polynomial identity argument.",
+      "definitions": "The family has leading term x^d, zero degree d − 1 coefficient and polynomial lower coefficients. The marked sections use polynomial evaluations and the times use compositional iteration.",
+      "hypotheses": "An arbitrary characteristic-zero field L, parameters in its algebraic closure, fixed d ≥ 2, polynomial coefficients and marked sections over L, and infinitely many parameters allowing two independent positive-time hits of β.",
+      "reviewer": "site-review-1WTPLtnIexgV_7d_dKd8vcsuQf_wu0lDS05ba1Dh1Es",
+      "scope": "The whole characteristic-zero expectation of Remark 2.8, using normal form as in Conjecture 2.6. The conjecture in prime characteristic and the other questions have separate scopes.",
+      "source_statement": "Shamil Asgarli and Dragos Ghioca, arXiv:2508.06279v2, §2.3, Remark 2.8, pp. 7–8, with Conjecture 2.6, equations (2.3.1)–(2.3.2), p. 6, and §1.1, p. 1. Remark 2.8 predicts that infinitude of common target parameters implies alternative (1) or (2) in characteristic zero."
+    },
+    "dependencies": "Mathlib at 56a005855ea17e0b0958f73ec801ae140b0a1679 on Lean 4.35.0, including algebraic closures, polynomials, compositional iteration and infinite sets.",
+    "domains": "The universe-polymorphic base L is a field with CharZero. AlgebraicClosure L is the common carrier for parameters and orbit points. Polynomial L and Polynomial (Polynomial L) encode marks, coefficients and the commuting family.",
+    "nonvacuity": "For L = ℚ the family fλ(x) = x² with marked sections T³, T⁵ and 1 has infinitely many common parameters because all roots of unity of 2-power order occur. The frozen target and an exact negation were independently compiled.",
+    "preparer": "site-publication-3a4cd6943346ba336e48f67850e5489b9004fed0",
+    "reviewer": "site-review-1WTPLtnIexgV_7d_dKd8vcsuQf_wu0lDS05ba1Dh1Es",
+    "source_sha256": "3984f212e71a1c6a2f552f57164197e315701e52785246d70089dbfda50bdfd0",
+    "target_digest": "a70601fbc58379cbd89b26985289c7c2dd6a00367800999332ea5639cf846ddf"
+  },
+  "schema": "mathesis.paper-target-proposal.v1",
+  "source": {
+    "authors": [
+      "Shamil Asgarli",
+      "Dragos Ghioca"
+    ],
+    "locator": "§2.3, Remark 2.8, pp. 7–8. The family and conclusions (1)–(2) are in Conjecture 2.6, eqs. (2.3.1)–(2.3.2), p. 6. Positive compositional iterate times are defined in §1.1, p. 1.",
+    "path": "README.md",
+    "prior_credit": "Asgarli and Ghioca state the characteristic-zero expectation in Remark 2.8. They propose using Ingram’s variation of canonical height, Baker–DeMarco’s Theorem 1.3 and Medvedev–Scanlon’s description of periodic curves. For data beyond the algebraic numbers they refer to Ghioca–Hsia–Tucker and Benedetto’s height-zero description over function fields.",
+    "revision": "3a4cd6943346ba336e48f67850e5489b9004fed0",
+    "sha256": "3984f212e71a1c6a2f552f57164197e315701e52785246d70089dbfda50bdfd0"
+  },
+  "source_digest": "3984f212e71a1c6a2f552f57164197e315701e52785246d70089dbfda50bdfd0",
+  "sources": {
+    "README.md": {
+      "sha256": "3984f212e71a1c6a2f552f57164197e315701e52785246d70089dbfda50bdfd0"
+    }
+  },
+  "target": {
+    "lean": "import Mathlib\n\nopen Polynomial\n\nuniverse u\n\n/-- Evaluate a marked polynomial in the fixed algebraic closure of the base field. -/\nnoncomputable def Collision28.markedValue {L : Type u} [Field L]\n    (a : L[X]) (parameter : AlgebraicClosure L) : AlgebraicClosure L :=\n  a.eval₂ (algebraMap L (AlgebraicClosure L)) parameter\n\n/-- The normal form is monic of degree d and has zero coefficient at degree d - 1. -/\nnoncomputable def Collision28.family {L : Type u} [Field L] (d : ℕ)\n    (c : Fin (d - 1) → L[X]) (parameter x : AlgebraicClosure L) : AlgebraicClosure L :=\n  x ^ d + ∑ i : Fin (d - 1), Collision28.markedValue (c i) parameter * x ^ (i : ℕ)\n\n/-- Specialize a polynomial family at a parameter in the algebraic closure. -/\nnoncomputable def Collision28.specialize {L : Type u} [Field L] (g : L[X][X])\n    (parameter : AlgebraicClosure L) : (AlgebraicClosure L)[X] :=\n  g.map (eval₂RingHom (algebraMap L (AlgebraicClosure L)) parameter)\n\n/-- Asgarli–Ghioca, arXiv:2508.06279v2, Remark 2.8 with Conjecture 2.6 (1)–(2). -/\ndef wishpool_target_prop : Prop :=\n  ∀ (L : Type u) [Field L] [CharZero L] (d : ℕ) (_ : 2 ≤ d)\n    (c : Fin (d - 1) → L[X]) (α₁ α₂ β : L[X]),\n    let f := Collision28.family d c\n    let a₁ := Collision28.markedValue α₁\n    let a₂ := Collision28.markedValue α₂\n    let b := Collision28.markedValue β\n    Set.Infinite {parameter : AlgebraicClosure L |\n      ∃ m n : ℕ, 0 < m ∧ 0 < n ∧\n        (f parameter)^[m] (a₁ parameter) = b parameter ∧\n        (f parameter)^[n] (a₂ parameter) = b parameter} →\n    (∃ (g : L[X][X]) (k m n : ℕ), 0 < k ∧\n      ∀ parameter : AlgebraicClosure L,\n        let G := (Collision28.specialize g parameter).eval\n        (f parameter)^[k] ∘ G = G ∘ (f parameter)^[k] ∧\n        ((f parameter)^[m] (a₁ parameter) = G ((f parameter)^[n] (a₂ parameter)) ∨\n         (f parameter)^[m] (a₂ parameter) = G ((f parameter)^[n] (a₁ parameter)))) ∨\n    (∃ k : ℕ, 0 < k ∧\n      ((∀ parameter, (f parameter)^[k] (a₁ parameter) = b parameter) ∨\n       (∀ parameter, (f parameter)^[k] (a₂ parameter) = b parameter)))\n",
+    "state": "preparing",
+    "target_digest": "a70601fbc58379cbd89b26985289c7c2dd6a00367800999332ea5639cf846ddf"
+  },
+  "target_id": "proposition"
+}

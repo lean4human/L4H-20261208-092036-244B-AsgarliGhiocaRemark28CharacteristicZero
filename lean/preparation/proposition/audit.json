@@ -1,0 +1,73 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "The coefficient sections can be zero. The source admits a constant family and places no distinctness condition on the three marked sections.",
+      "clause": "field-and-normal-form",
+      "conclusion": "The same field, degree, family and marked sections enter the antecedent and both conclusions.",
+      "definitions": "AlgebraicClosure L is the parameter and evaluation domain. Fin (d - 1) indexes precisely the powers from zero to d − 2. markedValue applies the base-field embedding to coefficients.",
+      "dependencies": "Mathlib Field, CharZero, AlgebraicClosure, Polynomial.eval₂ and finite sums.",
+      "hypotheses": "The leading coefficient is one, the degree d − 1 coefficient is zero, and each lower coefficient and each marked section is a polynomial over L.",
+      "nonvacuity": "L = ℚ and d = 2 give fλ(x) = x² when the sole available coefficient is zero.",
+      "quantifiers": "The inherited family ranges over every characteristic-zero base field, every fixed integer d ≥ 2, all lower coefficient polynomials and all three marked sections.",
+      "scope_and_credit": "Shamil Asgarli and Dragos Ghioca, arXiv:2508.06279v2, §2.3, Remark 2.8, pp. 7–8, with Conjecture 2.6, equations (2.3.1)–(2.3.2), p. 6, and §1.1, p. 1.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Both hit times may coincide and may vary with λ. Section 1.1 counts hits only at strictly positive times.",
+      "clause": "common-target-infinitude",
+      "conclusion": "Infinitude of this exact parameter set is the premise for the disjunction of alternatives (1) and (2).",
+      "definitions": "Set membership is the conjunction of the two strict forward hits with the same parameter and the same evaluated target section.",
+      "dependencies": "Mathlib Set.Infinite, Polynomial.eval₂ and Function.iterate.",
+      "hypotheses": "The two iterates use the same specialization fλ and start from the evaluations of α₁ and α₂ there.",
+      "nonvacuity": "For fλ(x) = x² and sections T³, T⁵ and 1, every 2ʳ-th root of unity is a common parameter at times m = n = r for r > 0.",
+      "quantifiers": "The implication assumes infinitely many parameters. For each such parameter there exist independent positive iterate times m and n.",
+      "scope_and_credit": "Shamil Asgarli and Dragos Ghioca, arXiv:2508.06279v2, §2.3, Remark 2.8, pp. 7–8, with Conjecture 2.6, equations (2.3.1)–(2.3.2), p. 6, and §1.1, p. 1.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The identity polynomial is an allowed commuting family. Time zero is the identity iterate. The family g may have general polynomial coefficients in the parameter.",
+      "clause": "commuting-family-relation",
+      "conclusion": "At every parameter, commutation and at least one oriented orbit equation hold. If a uniform orientation is read from the parenthesis in (2.3.2), it follows because the product of the two polynomial differences vanishes on the infinite closure.",
+      "definitions": "Specializing a bivariate polynomial evaluates its coefficient polynomials at λ. Equality of the composed functions agrees with polynomial equality over the infinite algebraic closure.",
+      "dependencies": "Mathlib Polynomial.map, eval₂RingHom, Polynomial.eval, Function.iterate and Function.comp.",
+      "hypotheses": "The two compositions use the same gλ and the same positive iterate of fλ. Both orbit orientations from (2.3.2) are present.",
+      "nonvacuity": "Identical marked sections satisfy the relation with g = X, k = 1 and m = n = 0.",
+      "quantifiers": "A single bivariate g and single times k, m and n are chosen before the universal parameter quantifier. The commute time is positive and the comparison times may be zero.",
+      "scope_and_credit": "Shamil Asgarli and Dragos Ghioca, arXiv:2508.06279v2, §2.3, Remark 2.8, pp. 7–8, with Conjecture 2.6, equations (2.3.1)–(2.3.2), p. 6, and §1.1, p. 1.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The single time is positive even if the chosen marked section equals the target section at time zero.",
+      "clause": "uniform-hit",
+      "conclusion": "The chosen starting section reaches β at the chosen time throughout the algebraic closure, as in Conjecture 2.6 (2).",
+      "definitions": "The two disjuncts encode the two possible choices of the single index j from condition (2).",
+      "dependencies": "Mathlib function iteration, equality and evaluation in AlgebraicClosure L.",
+      "hypotheses": "The starting mark and target are evaluated at the same parameter and the iterate uses its specialized family.",
+      "nonvacuity": "Taking β to be the first image of one starting section gives a witness with k = 1.",
+      "quantifiers": "One positive k and one index in {1, 2} must work for every parameter. The whole-field quantifier is inside each disjunct.",
+      "scope_and_credit": "Shamil Asgarli and Dragos Ghioca, arXiv:2508.06279v2, §2.3, Remark 2.8, pp. 7–8, with Conjecture 2.6, equations (2.3.1)–(2.3.2), p. 6, and §1.1, p. 1.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The characteristic-zero formulation includes families defined over ℚ and families with coefficients outside the algebraic numbers.",
+      "clause": "characteristic-zero-analogue",
+      "conclusion": "The concluding proposition is a disjunction. It states the expectation reported in §2.3 and may be proved or refuted against the frozen target.",
+      "definitions": "The proposition is the same common-target implication with a characteristic-zero field instance and exactly alternatives (1) and (2).",
+      "dependencies": "Mathlib characteristic zero, polynomial families over an arbitrary field and classical reasoning over its algebraic closure.",
+      "hypotheses": "The discussion of canonical heights, algebraic-number data and extensions to other data belongs to the proposed proof strategy. The formal hypothesis is the infinitude of the parameter set.",
+      "nonvacuity": "The monic quadratic family x² with power marked sections supplies an instance with an infinite common-target set where both alternatives can be tested.",
+      "quantifiers": "Remark 2.8 quantifies over dynamical systems over an arbitrary characteristic-zero field, with the inherited normal form and marked polynomials.",
+      "scope_and_credit": "Shamil Asgarli and Dragos Ghioca, arXiv:2508.06279v2, §2.3, Remark 2.8, pp. 7–8, with Conjecture 2.6, equations (2.3.1)–(2.3.2), p. 6, and §1.1, p. 1.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "0bac7a3b57ae239fbe1f88a821dec772729846be500369c3fd30f1edfbd0850d",
+  "repository": "lean4human/L4H-20261208-092036-244B-AsgarliGhiocaRemark28CharacteristicZero",
+  "reviewer_operation": "site-review-1WTPLtnIexgV_7d_dKd8vcsuQf_wu0lDS05ba1Dh1Es",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "I compared arXiv v1, fixed v2 and the journal with the frozen manuscript, normalized administrative record and exact Target.lean. Both languages preserve the characteristic-zero field and algebraic closure, the normal form, independent positive witness times, the commuting-family quantifiers and the uniform hit. Remark 2.8 contains the expectation in all three versions and gives possible proof ingredients. The manuscript attributes it to Shamil Asgarli and Dragos Ghioca. The frozen Lean target elaborated independently and matches the publication bytes and target digest.",
+  "source_digest": "3984f212e71a1c6a2f552f57164197e315701e52785246d70089dbfda50bdfd0",
+  "target_id": "proposition"
+}
