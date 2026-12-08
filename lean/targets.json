@@ -9,5 +9,34 @@
   "harness_revision": "e23bd358a985e46c85333ec5d51cdba90b7c58e2",
   "repository": "lean4human/L4H-20261208-092036-244B-AsgarliGhiocaRemark28CharacteristicZero",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "reading": {
+        "en": {
+          "statement": "Let $L$ be any field of characteristic zero and fix an algebraic closure $\\overline L$. Take an integer $d\\ge 2$ and polynomials $c_0,\\ldots,c_{d-2},\\alpha_1,\\alpha_2,\\beta\\in L[z]$. For each $\\lambda\\in\\overline L$ define the polynomial in normal form\n\n$$f_\\lambda(x)=x^d+\\sum_{i=0}^{d-2}c_i(\\lambda)x^i.$$\n\nWrite $f^{\\circ n}$ for the $n$th compositional iterate and take $f^{\\circ 0}=\\mathrm{id}$. Define the set of common-target parameters by\n\n$$C(\\alpha_1,\\alpha_2;\\beta)=\\{\\lambda\\in\\overline L:\\exists m,n\\ge 1,\\ f_\\lambda^{\\circ m}(\\alpha_1(\\lambda))=f_\\lambda^{\\circ n}(\\alpha_2(\\lambda))=\\beta(\\lambda)\\}.$$\n\nDoes infinitude of $C(\\alpha_1,\\alpha_2;\\beta)$ imply that at least one of the following conditions holds?\n\n**(1)** There exist a polynomial family $g_\\lambda(x)$ with coefficients polynomial in $\\lambda$ over $L$ and fixed integers $k>0$ and $m,n\\ge 0$. The family may be unnormalized. For all $\\lambda\\in\\overline L$,\n\n$$f_\\lambda^{\\circ k}\\circ g_\\lambda=g_\\lambda\\circ f_\\lambda^{\\circ k}$$\n\nand\n\n$$f_\\lambda^{\\circ m}(\\alpha_1(\\lambda))=g_\\lambda(f_\\lambda^{\\circ n}(\\alpha_2(\\lambda)))\\quad\\text{or}\\quad f_\\lambda^{\\circ m}(\\alpha_2(\\lambda))=g_\\lambda(f_\\lambda^{\\circ n}(\\alpha_1(\\lambda))).$$\n\n**(2)** There exist a fixed positive integer $k$ and a fixed index $j\\in\\{1,2\\}$ such that\n\n$$f_\\lambda^{\\circ k}(\\alpha_j(\\lambda))=\\beta(\\lambda)\\qquad(\\lambda\\in\\overline L).$$",
+          "title": "Asgarli–Ghioca’s characteristic-zero analogue for colliding orbits (Remark 2.8)",
+          "value": "The implication tests whether infinitely many shared target hits in a polynomial family force a relation between the marked orbits or a uniform hit of the target."
+        },
+        "zh": {
+          "statement": "设 $L$ 为任意特征零域，固定其代数闭包 $\\overline L$。取整数 $d\\ge 2$ 和多项式 $c_0,\\ldots,c_{d-2},\\alpha_1,\\alpha_2,\\beta\\in L[z]$。对每个 $\\lambda\\in\\overline L$，定义正常形多项式\n\n$$f_\\lambda(x)=x^d+\\sum_{i=0}^{d-2}c_i(\\lambda)x^i.$$\n\n记 $f^{\\circ n}$ 为 $n$ 次复合迭代，并令 $f^{\\circ 0}=\\mathrm{id}$。定义公共目标参数集\n\n$$C(\\alpha_1,\\alpha_2;\\beta)=\\{\\lambda\\in\\overline L:\\exists m,n\\ge 1,\\ f_\\lambda^{\\circ m}(\\alpha_1(\\lambda))=f_\\lambda^{\\circ n}(\\alpha_2(\\lambda))=\\beta(\\lambda)\\}.$$\n\n若 $C(\\alpha_1,\\alpha_2;\\beta)$ 无穷，以下两项是否至少成立一项？\n\n**(1)** 存在多项式族 $g_\\lambda(x)$，其系数是关于 $\\lambda$ 的 $L$ 上多项式，并存在固定整数 $k>0$ 和 $m,n\\ge 0$。允许该族采用一般形式。对每个 $\\lambda\\in\\overline L$，都有\n\n$$f_\\lambda^{\\circ k}\\circ g_\\lambda=g_\\lambda\\circ f_\\lambda^{\\circ k}$$\n\n并且\n\n$$f_\\lambda^{\\circ m}(\\alpha_1(\\lambda))=g_\\lambda(f_\\lambda^{\\circ n}(\\alpha_2(\\lambda)))\\quad\\text{或}\\quad f_\\lambda^{\\circ m}(\\alpha_2(\\lambda))=g_\\lambda(f_\\lambda^{\\circ n}(\\alpha_1(\\lambda))).$$\n\n**(2)** 存在固定的正整数 $k$ 和固定指标 $j\\in\\{1,2\\}$，使得\n\n$$f_\\lambda^{\\circ k}(\\alpha_j(\\lambda))=\\beta(\\lambda)\\qquad(\\lambda\\in\\overline L).$$",
+          "title": "Asgarli–Ghioca 轨道碰撞命题的特征零类比（备注 2.8）",
+          "value": "这一命题考察无穷多个参数处的公共目标命中是否迫使两条标记轨道满足统一关系，或迫使一个起点在统一时刻到达目标。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Shamil Asgarli",
+          "Dragos Ghioca"
+        ],
+        "locator": "§2.3, Remark 2.8, pp. 7–8. The family and conclusions (1)–(2) are in Conjecture 2.6, eqs. (2.3.1)–(2.3.2), p. 6. Positive compositional iterate times are defined in §1.1, p. 1.",
+        "path": "README.md",
+        "prior_credit": "Asgarli and Ghioca state the characteristic-zero expectation in Remark 2.8. They propose using Ingram’s variation of canonical height, Baker–DeMarco’s Theorem 1.3 and Medvedev–Scanlon’s description of periodic curves. For data beyond the algebraic numbers they refer to Ghioca–Hsia–Tucker and Benedetto’s height-zero description over function fields.",
+        "revision": "3a4cd6943346ba336e48f67850e5489b9004fed0",
+        "sha256": "3984f212e71a1c6a2f552f57164197e315701e52785246d70089dbfda50bdfd0"
+      },
+      "state": "preparing",
+      "target_digest": "a70601fbc58379cbd89b26985289c7c2dd6a00367800999332ea5639cf846ddf"
+    }
+  }
 }
