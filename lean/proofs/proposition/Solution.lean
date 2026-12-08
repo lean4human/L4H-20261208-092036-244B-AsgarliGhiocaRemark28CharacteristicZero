@@ -2,8 +2,6 @@ import Target
 
 open Polynomial
 
-universe u
-
 private theorem iterate_square {K : Type*} [CommMonoid K] (n : ℕ) (x : K) :
     (fun y : K => y ^ 2)^[n] x = x ^ (2 ^ n) := by
   induction n with
@@ -108,9 +106,9 @@ private theorem infinitely_many_hits {K : Type*} [Field K] [CharZero K] [IsAlgCl
   exact (Nat.lt_two_pow_self (n := r)).not_ge (hcard.trans (Nat.le_succ _))
 
 /-- The family x squared with marked sections X cubed and X to the fifth refutes the claim. -/
-theorem wishpool_disproof : ¬ wishpool_target_prop.{u} := by
+theorem wishpool_disproof : ¬ wishpool_target_prop := by
   intro conjecture
-  let L := ULift.{u} ℚ
+  let L := ULift ℚ
   have : CharZero L := ⟨fun a b hab =>
     Nat.cast_injective (R := ℚ) (by
       simpa using congrArg (ULift.ringEquiv : L ≃+* ℚ) hab)⟩
